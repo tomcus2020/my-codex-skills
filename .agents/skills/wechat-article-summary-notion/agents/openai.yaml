@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号总结入库"
+  short_description: "提取公众号文章，分段总结并写入默认 Notion 总结库"
+  default_prompt: "处理这个微信公众号文章链接：提取标题与正文，按段总结并导入默认 Notion 总结库。"
