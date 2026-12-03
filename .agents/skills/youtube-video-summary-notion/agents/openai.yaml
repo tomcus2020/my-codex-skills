@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Video Summary Notion"
+  short_description: "Transcribe and summarize YouTube videos to Notion."
+  default_prompt: "Use this skill to process a YouTube video, prefer usable Chinese or English subtitles over audio transcription, translate the transcript to Chinese when needed, split it into roughly 1100-character sections, write 专业简洁总结 and 翻译成人话, upsert the result into youtube视频文稿总结库, and return the original video title plus natural Chinese and English title versions at the top of the final response."
